@@ -1,0 +1,5 @@
+{
+  "name": "TT Manager",
+  "description": "A professional-grade Table Tennis tournament manager using the Swiss-system pairing algorithm for fair and competitive play.",
+  "requestFramePermissions": []
+}
